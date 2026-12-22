@@ -41,9 +41,11 @@ If you forget to do any of these below things, nothing bad will happen, but keep
 
 ## 5. Prefer Detailed Descriptions
 
-Make it clear what your add-on changes or updates, and provide any additional contextual information like what versions the pack is intended for, credits to any reference material.
+Make it clear what your add-on changes or updates, and provide any additional contextual information like what versions the pack is intended for, credits to any reference material, and/or any other useful remarks. **More is better than less.**
 
-*More is better than less!*
+::: warning Add-on descriptions made using generative AI will be denied!
+Not only is commercially-available generative AI generally inconsistent with our standards as a free, community-led project, but it reflects poorly on us when seen on an official Faithful website. If you cannot write a description in English, ask an add-on reviewer for help in your update reason.
+:::
 
 ## 6. Avoid NSFW Content
 
